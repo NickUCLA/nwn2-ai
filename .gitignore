@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+output/
+config/settings.json
+config/monitor.json
+config/chat_crop.json

@@ -1,0 +1,15 @@
+opencv-python
+numpy
+mss
+pytesseract
+easyocr
+pillow
+python-bidi
+pyclipper
+PyYAML
+scikit-image
+scipy
+Shapely
+torch
+torchvision
+rapidfuzz
